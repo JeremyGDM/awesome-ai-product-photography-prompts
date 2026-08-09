@@ -13,6 +13,7 @@ Every template below follows the same principle: **describe the product truth fi
 ## Contents
 
 - [How to use these prompts](#how-to-use-these-prompts)
+- [Real examples with prompts](#real-examples-with-prompts)
 - [White background / e-commerce listing](#white-background--e-commerce-listing)
 - [Product detail close-ups](#product-detail-close-ups)
 - [Lifestyle scenes](#lifestyle-scenes)
@@ -29,6 +30,166 @@ Every template below follows the same principle: **describe the product truth fi
 2. When the model supports reference images, upload your product photo and let the prompt direct only what should change.
 3. Only use source photos you have permission to use.
 4. Review each output against the real product before publishing — labels, proportions, materials, and claims.
+
+## Real examples with prompts
+
+Each image below was generated with the exact prompt shown (Nano Banana). Open the live page to see variations and try it yourself.
+
+### Minimal studio hero shot
+
+<img src="images/lipstick-studio.webp" alt="Minimal studio hero shot - AI product photography example" width="560" />
+
+A reusable template — every bracketed slot is a swap point. This exact structure produced the lipstick shot above.
+
+```text
+studio shot of [PRODUCT], placed on a [background], surrounded by soft shadows and gradient background, high-key lighting, shallow depth of field, ultra-sharp focus on the object, premium product photography, shot on a DSLR, minimal aesthetic, subtle reflections, commercial lighting setup
+```
+
+[Open this prompt in Pixonara →](https://pixonara.com/prompt/655)
+
+### Lifestyle scene with fictional branding
+
+<img src="images/honey-jar.webp" alt="Lifestyle scene with fictional branding - AI product photography example" width="560" />
+
+A full scene description: product truth first, then environment, then light. Note how the label text is pinned explicitly.
+
+<details>
+<summary>Show full prompt</summary>
+
+```text
+Ultra-realistic cinematic product shot of a premium honey jar placed inside a shallow wooden hollow surrounded by tall wild wheat and tiny yellow meadow flowers, captured from an intimate low-angle macro perspective with slight cinematic depth, transparent glass jar filled with luminous deep golden honey, topped with a satin bronze metallic lid and a narrow cream seal strip crossing vertically over the cap, minimal luxury label reading “HUNSET”, jar lightly touched by thin climbing ivy strands for a refined organic detail, one realistic honeybee hovering near the front glass surface while another rests on a wheat stem behind the jar, environment set in a quiet countryside field during late afternoon, warm sunlight filtering through wheat stalks from behind creating glowing translucency inside the honey and soft halo edges around the jar, foreground with blurred wheat tips and soft natural bokeh, distant background fading into creamy green and amber tones, shallow depth of field with extreme sharpness on jar textures, visible honey thickness, subtle glass reflections, detailed plant fibers and pollen particles in air, cinematic luxury advertising mood, shot on 90mm macro lens, f/2.2, ultra-detailed natural textures, premium organic brand campaign style, 8k resolution, no text, no watermark.
+```
+
+</details>
+
+[Open this prompt in Pixonara →](https://pixonara.com/prompt/1141)
+
+### Environment as a framing device
+
+<img src="images/chronograph-watch.webp" alt="Environment as a framing device - AI product photography example" width="560" />
+
+The rocks are doing the composition work — the prompt describes a camera discovering the product, not a studio setup.
+
+<details>
+<summary>Show full prompt</summary>
+
+```text
+A rugged, matte-black chronograph watch with bold orange accents is tightly framed between two textured rock formations, creating a natural vignette that directs all focus toward the dial; the scene opens with an ultra-close macro perspective, the camera slowly sliding laterally through the narrow rocky gap, maintaining an intimate, compressed field of view with no zoom-out, as if discovering the watch hidden within a harsh alpine environment. Cold mountain air subtly moves fine dust particles and faint mist across the frame, catching soft, diffused daylight that spills in from above, while a warm, low-angle sunlight grazes the rocks and reflects gently onto the watch face, creating a striking contrast between cool shadows and warm highlights. The camera continues a controlled micro-orbit around the watch at close range, allowing specular highlights to travel across the brushed metal bezel, engraved screws, and slightly textured rubber strap, emphasizing durability and premium craftsmanship. The orange indices and hands glow subtly as light shifts across the sapphire crystal, revealing crisp reflections and slight curvature distortions. In the blurred background, towering mountain peaks remain softly out of focus, adding depth without distraction, while tiny vibrations in the environment cause minuscule pebble shifts near the base, reinforcing realism. As the shot progresses, a faint breeze brushes across the strap, introducing barely perceptible movement, while light intensity fluctuates naturally as if clouds are passing overhead. The sequence ends in a locked, ultra-tight hero composition, perfectly centered within the rock frame, with high contrast, razor-sharp detail on the dial, and a cinematic interplay of shadow, texture, and controlled highlights that reinforce a premium, adventure-driven identity.
+```
+
+</details>
+
+[Open this prompt in Pixonara →](https://pixonara.com/prompt/1237)
+
+### High-energy commercial food shot
+
+<img src="images/strawberry-jam.jpg" alt="High-energy commercial food shot - AI product photography example" width="560" />
+
+Frozen motion plus a clearly readable fictional label. Good reference for social-ad hero images.
+
+<details>
+<summary>Show full prompt</summary>
+
+```text
+Ultra-realistic commercial food product advertising scene featuring a glass jar labeled "Classy Strawberry Jam" floating dynamically in mid-air. The jar is filled with glossy vibrant red strawberry jam and has a black lid with a premium black label showing fresh strawberries and the Classy brand logo clearly visible. Surrounding the jar are splashes of thick strawberry jam bursting outward in dramatic fluid motion, with droplets and shards of transparent glass frozen mid-air. Fresh whole strawberries, sliced strawberries, and green strawberry leaves float around the product to emphasize freshness. Behind the jar is a large smartphone screen displaying a social media post layout, suggesting an Instagram-style interface, symbolizing viral promotion. Floating around the composition are social media icons such as hearts, likes, comment bubbles, and hashtag symbols to represent online engagement. The background is a vibrant red-orange gradient with glowing highlights that enhance the energetic advertising feel. Cinematic studio lighting highlights the glossy texture of the jam, reflective glass jar, and dynamic splashes. High-end commercial advertising style, macro product photography, ultra-detailed textures, shallow depth of field, photorealistic, 8K resolution.
+```
+
+</details>
+
+[Open this prompt in Pixonara →](https://pixonara.com/prompt/1219)
+
+### Structured creative-direction prompt
+
+<img src="images/espresso-artifact.webp" alt="Structured creative-direction prompt - AI product photography example" width="560" />
+
+A long, role-based prompt that treats the model as a creative director. Useful pattern for concept and campaign work.
+
+<details>
+<summary>Show full prompt</summary>
+
+```text
+BAGEL LABS.
+Act as a creative director curating a wide-ranging, eclectic collection of “recontextualized everyday objects.”
+
+DIVERSE OBJECT SELECTION (MANDATORY VARIETY):
+Randomly select ONE object from these distinct categories to ensure diversity:
+Analog Office & Desk:
+Sport & Leisure:
+Barware & Kitchen:
+Utility & Tools:
+Grooming:
+Travel:
+
+SELECTED CATEGORY:
+Barware & Kitchen
+
+CHOSEN OBJECT:
+A coffee machine and coffee cup — instantly recognizable, reimagined as a luxury technological artifact.
+
+THE CONCEPT:
+Recontextualize the everyday coffee machine as a transparent, high-precision object of engineered beauty.  
+A fully glass espresso machine reveals its internal systems: hot water circulation, pressure chambers, coffee bean hopper, grinding mechanism, and extraction pathway. Integrated computer circuitry runs through the machine like a nervous system, visually linking ritual, data, and energy.
+
+Fresh coffee is actively pouring from the machine into a matching glass cup, captured mid-flow. The moment feels frozen, precise, and intentional—ritual meets technology.
+
+MATERIALS & FINISH:
+- COFFEE MACHINE BODY:
+  Precision-molded optical glass with subtle green-tinted transparency. Internal structure is fully visible and meticulously organized.
+- INTERNAL COMPONENTS:
+  - Hot water tubes and pressure lines clearly visible, rendered in brushed titanium and warm grey.
+  - Coffee bean chamber visible at the top with realistic roasted beans.
+  - Grinding and extraction mechanisms exposed, engineered and clean.
+- CIRCUITRY:
+  Integrated PC-style circuitry embedded within the machine’s internal architecture.
+  - Circuit paths in muted industrial orange.
+  - Supporting components in graphite and titanium tones.
+  Circuits are physical and structural, not glowing or decorative.
+- COFFEE CUP:
+  Matching optical glass cup with weighted base and refined silhouette.
+  Subtle BAGEL LABS logomark engraved near the base.
+- BRAND INTEGRATION:
+  BAGEL LABS logomark engraved into the glass body of the machine (side or rear plane), and subtly etched on the cup.
+  No stickers. No printed logos.
+
+ACTION / MOMENT:
+Coffee is visibly flowing from the machine into the glass cup.
+Liquid motion is realistic and smooth.
+Crema and color gradient are visible through the glass, emphasizing transparency and material depth.
+
+PRESENTATION (NO BOXES):
+The coffee machine and cup stand fully exposed on a minimal pedestal or surface.
+No packaging, no housing, no covers.
+All components are visible by design.
+
+PHOTOGRAPHY & LIGHTING:
+Style: High-end product editorial (Wallpaper* / Dezeen).
+Lighting: Soft, studio high-key lighting with carefully controlled reflections to highlight glass thickness, liquid motion, and internal depth. No harsh shadows.
+Background: Clean, seamless light grey or white cyclorama.
+
+COLOR & GRADING:
+Primary tones: transparent glass with subtle green tint, warm greys, titanium neutrals.
+Accent: restrained BAGEL LABS orange within the circuitry only.
+Overall mood: clean, intelligent, technological luxury.
+
+GRAPHIC OVERLAYS (UI):
+- Bottom Left:
+  A small, minimalist two-line descriptor identifying the object.
+- Bottom Right:
+  A small, discreet, monochrome BAGEL LABS logomark.
+Do not visualize font names or color codes.
+
+CAMERA & DETAIL:
+Full-frame, 50mm equivalent.
+Ultra-high realism: accurate glass refraction, liquid physics, micro-detail in circuits and mechanical parts.
+Shallow depth of field allowed, but machine and cup must remain fully legible.
+
+NEGATIVE PROMPT:
+No people, no hands, no kitchens, no cafes, no clutter, no packaging, no stickers, no printed text on surfaces, no neon colors, no glow effects, no cartoon or CGI look, no fingerprints, no dust, no watermarks.
+```
+
+</details>
+
+[Open this prompt in Pixonara →](https://pixonara.com/prompt/927)
 
 ## White background / e-commerce listing
 
