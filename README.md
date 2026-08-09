@@ -14,6 +14,7 @@ Every template below follows the same principle: **describe the product truth fi
 
 - [How to use these prompts](#how-to-use-these-prompts)
 - [Real examples with prompts](#real-examples-with-prompts)
+- [Prompt gallery: 122 images with full prompts](#prompt-gallery-122-images-with-full-prompts)
 - [White background / e-commerce listing](#white-background--e-commerce-listing)
 - [Product detail close-ups](#product-detail-close-ups)
 - [Lifestyle scenes](#lifestyle-scenes)
@@ -190,6 +191,18 @@ No people, no hands, no kitchens, no cafes, no clutter, no packaging, no sticker
 </details>
 
 [Open this prompt in Pixonara →](https://pixonara.com/prompt/927)
+
+## Prompt gallery: 122 images with full prompts
+
+Browse the full gallery by category — every entry shows the generated image next to the exact prompt that produced it:
+
+| Category | Entries | What's inside |
+| --- | --- | --- |
+| [Product & Brand Photography](prompts/product-photography.md) | 40 | Packshots, skincare, beverages, luxury product scenes |
+| [Food & Drink](prompts/food-and-drink.md) | 42 | Commercial food shots, splashes, recipe infographics |
+| [Poster & Campaign Design](prompts/poster-design.md) | 40 | Fashion editorials, campaign posters, magazine covers |
+
+All examples use fictional branding and link to a live page where you can run the prompt with your own product.
 
 ## White background / e-commerce listing
 
