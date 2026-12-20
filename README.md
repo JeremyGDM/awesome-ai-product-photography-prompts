@@ -330,6 +330,14 @@ with the product right of center.
 
 > Tip: never let the model generate your price, product name, or legal text — add exact copy in your design tool afterwards.
 
+Use a product reference photo for a printed menu poster. Keep the label and packaging faithful, and place type in a reserved area after generation.
+
+```text
+Use [authorized product photo] for the exact shape, colors, packaging, and label placement. Place the product on [setting] with [light direction] in a [print aspect ratio] composition. Keep the product in the lower half and a clean area in the upper right for type. Do not create new logo art, prices, or dates. Check the draft against the supplied reference before manually adding approved wording.
+```
+
+[Source and Chinese worked delivery guide](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) by the Ace Data Cloud team. This addition is a reusable practice prompt; it makes no output-quality claim.
+
 ## Food and drink
 
 ```text
